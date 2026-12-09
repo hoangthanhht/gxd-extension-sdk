@@ -1,0 +1,26 @@
+{
+	"name": "@gxd/license-client",
+	"version": "1.0.0",
+	"description": "License check for paid GXD extensions (GXD One only): verifies the CRM Ed25519 token inside the extension.",
+	"private": true,
+	"license": "UNLICENSED",
+	"type": "commonjs",
+	"main": "dist/gxdLicenseClient.js",
+	"types": "src/gxdLicenseClient.ts",
+	"files": [
+		"dist",
+		"src"
+	],
+	"scripts": {
+		"build": "node build.mjs",
+		"prepare": "node build.mjs",
+		"typecheck": "tsc --noEmit -p .",
+		"test": "node build.mjs && node --test test/gxdLicenseClient.test.mjs"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.2",
+		"@types/vscode": "^1.100.0",
+		"esbuild": "^0.25.0",
+		"typescript": "^5.7.0"
+	}
+}
