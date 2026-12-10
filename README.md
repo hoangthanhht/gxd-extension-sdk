@@ -24,7 +24,7 @@ Kết quả đúng được nhớ 10 phút.
 
 ## Gắn vào extension
 
-1. Cài thư viện từ git (repo private, máy dev cần quyền đọc repo này), **ghim theo tag**:
+1. Cài thư viện từ git (repo public, không cần đăng nhập), **ghim theo tag**. Repo mẫu `gxd-extension-template` đã khai sẵn dòng này:
 
    ```bash
    npm install --save git+https://github.com/hoangthanhht/gxd-extension-sdk.git#v1.0.0
